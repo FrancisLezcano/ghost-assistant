@@ -40,3 +40,29 @@ exit
 help
 game
 exit
+help
+exit
+help
+history
+time
+read
+read
+
+exit
+help
+note
+note push to git!!
+read
+clear
+time
+history
+exit
+help
+note test 1 befor goin to git
+read
+time
+weather palsprings
+weather palm springs
+search git
+read
+exit

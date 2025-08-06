@@ -164,7 +164,6 @@ while True:
         ]
         speak("Listing available commands.")
         for line in help_text:
-            print("  " + line)
             speak(line)
 
     elif cmd.startswith("note "):
@@ -176,7 +175,6 @@ while True:
         if memory:
             speak("Reading memory.")
             for i, note in enumerate(memory, 1):
-                print(f"  {i}. {note}")
                 speak(note)
         else:
             speak("Memory is empty.")
@@ -222,9 +220,7 @@ while True:
                 history = f.readlines()
             speak("Here are your past commands.")
             for line in history[-10:]:
-                line = line.strip()
-                print("  " + line)
-                speak(line)
+                speak(line.strip())
         else:
             speak("No command history found.")
 
